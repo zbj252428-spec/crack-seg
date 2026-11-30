@@ -1,0 +1,46 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "训练 full",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/train_crackseg.py",
+      "args": [
+        "--data", "datasets/crack-seg.yaml",
+        "--variant", "full",
+        "--output", "runs/dmc_toponet"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    },
+    {
+      "name": "评估 test",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/evaluate_crackseg.py",
+      "args": [
+        "--data", "datasets/crack-seg.yaml",
+        "--checkpoint", "runs/dmc_toponet/best.pt",
+        "--split", "test",
+        "--save-predictions"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    },
+    {
+      "name": "可视化预测",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/predict_test_visualize.py",
+      "args": [
+        "--checkpoint", "runs/dmc_toponet/best.pt"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    }
+  ]
+}

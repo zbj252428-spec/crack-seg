@@ -1,0 +1,33 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------- 数据集（105MB，体积大，不入库） ----------
+datasets/images/
+datasets/labels/
+datasets/*.zip
+
+# ---------- 训练产物与权重 ----------
+runs/
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.ckpt
+
+# ---------- IDE / 系统 ----------
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 日志与本地配置 ----------
+*.log
+.env
+.env.*

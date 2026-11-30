@@ -1,0 +1,6 @@
+numpy>=1.24
+Pillow>=10.0
+PyYAML>=6.0
+# Install a CUDA-enabled PyTorch build matching the GPU machine before these packages.
+torch>=2.2
+

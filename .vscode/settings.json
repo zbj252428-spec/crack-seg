@@ -1,0 +1,19 @@
+{
+  "python.defaultInterpreterPath": "E:\\anaconda3\\envs\\yolo\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.extraPaths": ["${workspaceFolder}"],
+  "files.encoding": "utf8",
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/.idea": true
+  },
+  "search.exclude": {
+    "**/datasets/images": true,
+    "**/datasets/labels": true,
+    "**/runs": true
+  },
+  "editor.rulers": [100],
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true
+}
